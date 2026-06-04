@@ -1,0 +1,80 @@
+.hero-section {
+  text-align: center;
+  padding: 80px 20px 40px;
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.hero-content h1 {
+  font-size: 64px;
+  line-height: 1.2;
+  font-weight: 500;
+  margin-bottom: 24px;
+  letter-spacing: -1px;
+}
+.hero-content p {
+  color: var(--text-light);
+  font-size: 16px;
+  max-width: 550px;
+  margin: 0 auto;
+}
+.hero-graphics {
+  position: relative;
+  height: 280px;
+  max-width: 900px;
+  margin: 60px auto 0;
+}
+
+.avatar {
+  position: absolute;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  z-index: 2;
+  animation: float 6s ease-in-out infinite;
+}
+.avatar:nth-child(even) {
+  animation: float-reverse 7s ease-in-out infinite;
+}
+.avatar:hover {
+  transform: scale(1.1) translateY(-5px);
+  z-index: 10;
+}
+
+.av-1 { left: 5%; top: 80px; width: 80px; height: 80px; }
+.av-2 { left: 20%; top: 120px; width: 90px; height: 90px; }
+.av-3 { left: 35%; top: 0px; width: 80px; height: 80px; }
+.av-4 { left: 45%; top: 100px; width: 70px; height: 70px; }
+.av-5 { right: 30%; top: 40px; width: 90px; height: 90px; border-radius: 0; object-fit: cover; } /* This one is in the yellow box */
+.av-6 { right: 15%; top: 10px; width: 80px; height: 80px; border: 4px solid var(--primary-dark); }
+.av-7 { right: 5%; top: 100px; width: 75px; height: 75px; }
+
+.yellow-box {
+  position: absolute;
+  right: 29.5%;
+  top: 35px;
+  width: 100px;
+  height: 100px;
+  border: 4px solid var(--accent);
+  z-index: 1;
+  animation: spin-slow 20s linear infinite;
+}
+
+.wavy-line-left {
+  position: absolute;
+  left: -20px;
+  top: 20px;
+  width: 40px;
+  height: 100px;
+  border-left: 3px solid var(--text-dark);
+  border-radius: 50%;
+  clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%);
+  animation: float 5s ease-in-out infinite;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 { font-size: 40px; }
+  .hero-graphics { height: 180px; }
+  .avatar { width: 50px !important; height: 50px !important; }
+  .yellow-box { width: 60px; height: 60px; top: 35px; right: 28%; }
+}
